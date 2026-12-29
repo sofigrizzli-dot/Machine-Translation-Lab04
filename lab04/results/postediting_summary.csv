@@ -1,0 +1,4 @@
+﻿system,segments,total_time,mean_time,total_words,edited_segments,edited_percent,seconds_per_word,words_per_hour,hours
+llm,6,236.1,39.35,81,3,50.0,2.91,1235.07,0.0656
+marian,6,406.11,67.68,81,5,83.33,5.01,718.03,0.1128
+nllb,6,268.21,44.7,81,5,83.33,3.31,1087.21,0.0745

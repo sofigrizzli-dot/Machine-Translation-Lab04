@@ -1,0 +1,4 @@
+﻿system,BLEU,chrF,chrF++,COMET,total_errors,total_penalty,penalty_per_segment,BLEU_rank,chrF_rank,chrF++_rank,COMET_rank,MQM_rank
+marian,41.0074,72.163,68.8163,0.9166191716988882,8,20,1.6667,2,3,3,2,3
+nllb,43.6737,72.625,69.2346,0.8898309916257858,5,9,0.75,1,2,2,3,1
+llm,40.6841,74.0745,70.4463,0.9291220704714457,5,17,1.4167,3,1,1,1,2

@@ -1,0 +1,4 @@
+﻿system,BLEU,sacrebleu_version,BLEU_signature,chrF,chrF++,chrF_signature,chrF++_signature,COMET,COMET_model
+marian,41.0074,2.6.0,nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0,72.163,68.8163,nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0,nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.6.0,0.9166191716988882,Unbabel/wmt22-comet-da
+nllb,43.6737,2.6.0,nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0,72.625,69.2346,nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0,nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.6.0,0.8898309916257858,Unbabel/wmt22-comet-da
+llm,40.6841,2.6.0,nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0,74.0745,70.4463,nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0,nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.6.0,0.9291220704714457,Unbabel/wmt22-comet-da

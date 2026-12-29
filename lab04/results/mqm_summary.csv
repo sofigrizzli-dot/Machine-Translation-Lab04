@@ -1,0 +1,4 @@
+﻿system,Minor,Major,Critical,total_errors,total_penalty,penalty_per_segment,source_words,penalty_per_1000_words
+marian,5,3,0,8,20,1.6667,164,121.9512
+nllb,4,1,0,5,9,0.75,164,54.878
+llm,2,3,0,5,17,1.4167,164,103.6585

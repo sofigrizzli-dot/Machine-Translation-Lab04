@@ -1,0 +1,5 @@
+﻿metric,spearman_rho,p_value,n
+BLEU,0.0634,0.7134,36
+chrF,-0.1357,0.4301,36
+chrF++,-0.106,0.5385,36
+COMET,-0.135,0.4326,36
